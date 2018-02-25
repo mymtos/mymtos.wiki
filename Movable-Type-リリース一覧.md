@@ -24,3 +24,4 @@ MTOS 5.2.13 以降
 |6.3.5 パッチ|2017/07/21|-|https://www.sixapart.jp/movabletype/news/2017/07/21-1100.html|
 |6.2.7, 6.3.6|2017/10/19|あり|https://www.sixapart.jp/movabletype/news/2017/10/19-1102.html|
 |6.3.7|2018/02/21|あり|https://www.sixapart.jp/movabletype/news/2018/02/21-1100.html|
+|6.3.7 パッチ|2018/02/23|-|https://www.sixapart.jp/movabletype/news/2018/02/23-1100.html|
