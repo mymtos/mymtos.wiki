@@ -1,8 +1,15 @@
 MTOS 5.2.13 以降
 
+## MT5
+
 |バージョン|リリース日|ソフトウェア版のセキュリティアップデート|リリース内容|
 |-|-|-|-|
 |5.2.13, 6.0.8|2015/04/15|あり|https://www.sixapart.jp/movabletype/news/2015/04/15-1045.html|
+
+## MT6
+
+|バージョン|リリース日|ソフトウェア版のセキュリティアップデート|リリース内容|
+|-|-|-|-|
 |6.1.1|同上|あり|https://www.sixapart.jp/movabletype/news/2015/04/15-1100.html|
 |6.1.2|2015/07/01|-|https://www.sixapart.jp/movabletype/news/2015/07/01-1100.html|
 |6.2|2015/10/08|-|https://www.sixapart.jp/movabletype/news/2015/10/08-1100.html|
@@ -25,3 +32,17 @@ MTOS 5.2.13 以降
 |6.2.7, 6.3.6|2017/10/19|あり|https://www.sixapart.jp/movabletype/news/2017/10/19-1102.html|
 |6.3.7|2018/02/21|あり|https://www.sixapart.jp/movabletype/news/2018/02/21-1100.html|
 |6.3.7 パッチ|2018/02/23|-|https://www.sixapart.jp/movabletype/news/2018/02/23-1100.html|
+
+## MT7
+
+|バージョン|リリース日|ソフトウェア版のセキュリティアップデート|リリース内容|
+|-|-|-|-|
+|7 Developer Preview（アルファ）|2017/10/10|-|https://www.sixapart.jp/movabletype/news/2017/10/10-1100.html
+|7 Developer Preview（アルファ 2）|2017/11/08|-|https://www.sixapart.jp/movabletype/news/2017/11/08-1100.html|
+|7 ベータ|2018/02/28|-|https://www.sixapart.jp/movabletype/news/2018/02/28-1100.html|
+|7 ベータ 2|2018/03/14|-|https://www.sixapart.jp/movabletype/news/2018/03/14-1100.html|
+|7 ベータ 3|2018/04/04|-|https://www.sixapart.jp/movabletype/news/2018/04/04-1100.html|
+|7 RC|2018/04/18|（あり）|https://www.sixapart.jp/movabletype/news/2018/04/18-1100.html|
+|7 RC2|2018/04/25|（あり）|https://www.sixapart.jp/movabletype/news/2018/04/25-1100.html|
+|7 r.4207|2018/05/16|-|https://www.sixapart.jp/movabletype/news/2018/05/16-1100.html|
+|7 r.4208|2018/05/30|-|https://www.sixapart.jp/movabletype/news/2018/05/30-1100.html|
