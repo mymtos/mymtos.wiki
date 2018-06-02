@@ -10,7 +10,7 @@ MTOS 5.2.13 以降
 
 |バージョン|リリース日|ソフトウェア版のセキュリティアップデート|リリース内容|
 |-|-|-|-|
-|6.1.1|同上|あり|https://www.sixapart.jp/movabletype/news/2015/04/15-1100.html|
+|6.1.1|2015/04/15|あり|https://www.sixapart.jp/movabletype/news/2015/04/15-1100.html|
 |6.1.2|2015/07/01|-|https://www.sixapart.jp/movabletype/news/2015/07/01-1100.html|
 |6.2|2015/10/08|-|https://www.sixapart.jp/movabletype/news/2015/10/08-1100.html|
 |6.2 パッチ|2015/10/30|-|https://www.sixapart.jp/movabletype/news/2015/10/30-1710.html|
