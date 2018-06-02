@@ -1,1 +1,1 @@
-Welcome to the movabletype wiki!
+Welcome to the mymtos wiki!
