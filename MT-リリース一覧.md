@@ -46,3 +46,4 @@ MTOS 5.2.13 以降
 |7 RC2|2018/04/25|（あり）|https://www.sixapart.jp/movabletype/news/2018/04/25-1100.html|
 |7 r.4207|2018/05/16|-|https://www.sixapart.jp/movabletype/news/2018/05/16-1100.html|
 |7 r.4208|2018/05/30|-|https://www.sixapart.jp/movabletype/news/2018/05/30-1100.html|
+|7 r.4209|2018/06/13|-|https://www.sixapart.jp/movabletype/news/2018/06/13-1100.html|
